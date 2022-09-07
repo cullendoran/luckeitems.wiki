@@ -2,6 +2,7 @@
  Wooden Emblems :
  Gives you +2 damage to a class
 
+![GPWarriorEmblem](https://user-images.githubusercontent.com/46353330/188974913-9b205a4f-9f35-4a5d-a0b0-7445c149079a.png)
 GP Emblems: Gives you +4% damage to a class
 
 Evil Emblems: TBD
