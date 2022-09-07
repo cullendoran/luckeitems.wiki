@@ -1,0 +1,1 @@
+Melter: Used to combine two different ores into one
