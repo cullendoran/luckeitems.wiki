@@ -1,1 +1,1 @@
-Melter: Used to combine two different ores into one
+Melter: Used to melt two different ores into one, needs to be formed and cooled after
