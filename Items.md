@@ -1,4 +1,6 @@
-Wooden Emblems: Gives you +2 damage to a class
+![WoodWarriorEmblem](https://user-images.githubusercontent.com/46353330/188970708-5a42ae05-a317-454a-9c4e-4fa72006c402.png)
+ Wooden Emblems :
+ Gives you +2 damage to a class
 
 GP Emblems: Gives you +4% damage to a class
 
@@ -10,8 +12,10 @@ Planterra Emblems: TBD
 
 Lunar Emblems: TBD
 
+![GPBucket](https://user-images.githubusercontent.com/46353330/188971049-aa84eafa-33f1-4095-857c-a366ac735179.png)
 GP Bucket: Used to craft GP bars at an anvil near water
 
+![GPBar](https://user-images.githubusercontent.com/46353330/188970993-f4b5b63b-db4b-4cec-bff5-258d2d580435.png)
 GP Bar: Used to craft GP items and Reinforced GP Bars
 
 Reinforced GP Bucket: TBD
