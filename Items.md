@@ -7,7 +7,8 @@
 ![GPWarriorEmblem](https://user-images.githubusercontent.com/46353330/188974913-9b205a4f-9f35-4a5d-a0b0-7445c149079a.png)
 GP Emblems: Gives you +4% damage to a class
 
-Evil Emblems: TBD
+![EvilWarriorEmblem](https://user-images.githubusercontent.com/46353330/189243552-d523c969-01a9-444c-bbd6-0f4cb0577865.png)
+Evil Emblems: Gives you +7% damage to a class, also gives +7 defense when in the corruption/crimson
 
 Reinforced GP Emblems: TBD
 
