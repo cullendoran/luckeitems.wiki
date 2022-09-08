@@ -1,3 +1,5 @@
+# Accessories
+## Emblem
 ![WoodWarriorEmblem](https://user-images.githubusercontent.com/46353330/188970708-5a42ae05-a317-454a-9c4e-4fa72006c402.png)
  Wooden Emblems :
  Gives you +2 damage to a class
@@ -13,6 +15,23 @@ Planterra Emblems: TBD
 
 Lunar Emblems: TBD
 
+## Combined Emblems
+Combined Wooden Emblem: TBD
+
+Combined GoldenPlatinum Emblem: TBD
+
+Combined Evil Emblem: TBD
+
+Combined Reinforced GP Emblem: TBD
+
+Combined Planterra Emblem: TBD
+
+Combined Lunar Emblem: TBD
+
+## Mega Accessories
+Accession Emblem: TBD
+
+# Materials
 ![GPBucket](https://user-images.githubusercontent.com/46353330/188971049-aa84eafa-33f1-4095-857c-a366ac735179.png)
 GP Bucket: Used to craft GP bars at an anvil near water
 
@@ -23,4 +42,5 @@ Reinforced GP Bucket: TBD
 
 Reinforced GP Bar: TBD
 
+# Boss Summons
 Shiny Coin: TBD
