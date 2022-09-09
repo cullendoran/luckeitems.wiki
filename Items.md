@@ -1,5 +1,5 @@
 # Accessories
-## Emblem
+## Emblems
 ![WoodWarriorEmblem](https://user-images.githubusercontent.com/46353330/188970708-5a42ae05-a317-454a-9c4e-4fa72006c402.png)
  Wooden Emblems :
  Gives you +2 damage to a class
