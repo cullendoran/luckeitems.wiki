@@ -16,7 +16,18 @@ Planterra Emblems: TBD
 
 Lunar Emblems: TBD
 
-## Combined Emblems
+## Boss Accessories
+### Mech Bosses
+
+Soul of Corruption: TBD
+
+Soul of Crimson: TBD
+
+Soul of Undead: TBD
+
+Soul of Earth: TBD
+
+## Combined Accessories
 
 ![WoodCombinedEmblem](https://user-images.githubusercontent.com/46353330/189450246-a5cc3d58-bd5c-41d0-acb6-f7db2a06ca71.png)
 Combined Wooden Emblem: Gives you +2 damage to each class
